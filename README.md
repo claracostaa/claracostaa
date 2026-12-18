@@ -64,19 +64,13 @@
 
 ##
 
-<br>
-
-<br>
-
-##
-
 ## 👩🏻‍💻 Sobre mim
 
-💻 Sou estudante e tenho interesse em tecnologia, programação e desenvolvimento de sistemas.
+Curso Desenvolvimento de Sistemas no SENAI e tenho interesse em tecnologia, programação e desenvolvimento de sistemas.
 
 Atualmente estou desenvolvendo meus conhecimentos em programação, desenvolvimento, banco de dados e Back-End, buscando transformar o que aprendo em projetos práticos.
 
-> 🚀 Aprender → Praticar → Criar → Evoluir
+> Aprender → Praticar → Criar → Evoluir
 
 ##
 
@@ -97,7 +91,6 @@ Atualmente estou desenvolvendo meus conhecimentos em programação, desenvolvime
 
 | Projeto | Tecnologias | Descrição |
 |---|---|---|
-| HTML, CSS, JavaScript | Sites | Projetos |
 | 💊 Farmácia Vida Saudável | MySQL | Modelagem e criação de banco de dados |
 | ⚙️ Sistema de Gestão | HTML, CSS, JavaScript | Projeto acadêmico de gerenciamento de ordens de serviço |
 | 💻 Atividades acadêmicas | HTML, JavaScript, MySQL | Exercícios e práticas de desenvolvimento |
@@ -107,7 +100,7 @@ Atualmente estou desenvolvendo meus conhecimentos em programação, desenvolvime
 ## 🎯 Meus objetivos
 
 - 🚀 Evoluir cada vez mais na programação.
-- 💻 Desenvolver projetos reais e úteis.
+- 💻 Desenvolver projetos.
 - 🌐 Criar aplicações Web completas.
 - 🗄️ Aprofundar meus conhecimentos em banco de dados.
 - ⚙️ Aprimorar minhas habilidades em Back-End.
@@ -115,8 +108,6 @@ Atualmente estou desenvolvendo meus conhecimentos em programação, desenvolvime
 - 👩🏻‍💻 Crescer profissionalmente na área de tecnologia.
 
 ##
-
-### 💡 "Transformando aprendizado em conhecimento e ideias em projetos."
 
 <div align="center">
 
