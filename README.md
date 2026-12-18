@@ -66,6 +66,58 @@
 
 <br>
 
+<br>
+
+##
+
+## 👩🏻‍💻 Sobre mim
+
+💻 Sou estudante e tenho interesse em tecnologia, programação e desenvolvimento de sistemas.
+
+Atualmente estou desenvolvendo meus conhecimentos em programação, desenvolvimento, banco de dados e Back-End, buscando transformar o que aprendo em projetos práticos.
+
+> 🚀 Aprender → Praticar → Criar → Evoluir
+
+##
+
+## 📚 O que estou estudando
+
+- 🌐 HTML & CSS
+- ⚡ JavaScript
+- 🗄️ Banco de Dados & MySQL
+- ⚙️ Desenvolvimento Back-End
+- 💻 Desenvolvimento de Sistemas
+- 🔧 Git & GitHub
+- 🧠 Lógica de Programação
+- 🎨 Design e desenvolvimento de interfaces
+
+##
+
+## 💻 Meus projetos
+
+| Projeto | Tecnologias | Descrição |
+|---|---|---|
+| HTML, CSS, JavaScript | Sites | Projetos |
+| 💊 Farmácia Vida Saudável | MySQL | Modelagem e criação de banco de dados |
+| ⚙️ Sistema de Gestão | HTML, CSS, JavaScript | Projeto acadêmico de gerenciamento de ordens de serviço |
+| 💻 Atividades acadêmicas | HTML, JavaScript, MySQL | Exercícios e práticas de desenvolvimento |
+
+##
+
+## 🎯 Meus objetivos
+
+- 🚀 Evoluir cada vez mais na programação.
+- 💻 Desenvolver projetos reais e úteis.
+- 🌐 Criar aplicações Web completas.
+- 🗄️ Aprofundar meus conhecimentos em banco de dados.
+- ⚙️ Aprimorar minhas habilidades em Back-End.
+- 🔧 Aprender novas tecnologias.
+- 👩🏻‍💻 Crescer profissionalmente na área de tecnologia.
+
+##
+
+### 💡 "Transformando aprendizado em conhecimento e ideias em projetos."
+
 <div align="center">
 
   [![Gmail](https://img.shields.io/badge/Gmail-2e3440?style=for-the-badge&logo=gmail&logoColor=fff)](mailto:mariaclcostabeli@gmail.com)
