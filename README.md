@@ -53,7 +53,7 @@
 </div>
 
 <div align="center" style="display: inline_block"><br>
-  <img width="45" src="file:///C:/Users/Dell/Downloads/python-svgrepo-com.svg" />
+  <img width="45" src="https://camo.githubusercontent.com/609b03f0658270cded986e63455bc83a8110995c0eb40974a3119f9ec771b8cb/68747470733a2f2f736b696c6c69636f6e732e6465762f69636f6e733f693d707974686f6e" />
   <img width="45" src="https://raw.githubusercontent.com/tandpfun/skill-icons/65dea6c4eaca7da319e552c09f4cf5a9a8dab2c8/icons/JavaScript.svg" />
   <img width="45" src="https://raw.githubusercontent.com/tandpfun/skill-icons/65dea6c4eaca7da319e552c09f4cf5a9a8dab2c8/icons/HTML.svg" />
   <img width="45" src="https://raw.githubusercontent.com/tandpfun/skill-icons/65dea6c4eaca7da319e552c09f4cf5a9a8dab2c8/icons/CSS.svg" />
