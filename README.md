@@ -65,9 +65,9 @@
 
 ##
 
-## 👩🏻‍💻 Sobre mim
+## Olá, eu sou a Clara👋
 
-Curso Desenvolvimento de Sistemas no SENAI e tenho interesse em tecnologia, programação e desenvolvimento de sistemas.
+Curso no SENAI e tenho interesse em tecnologia, programação e desenvolvimento de sistemas.
 
 Atualmente estou desenvolvendo meus conhecimentos em programação, desenvolvimento, banco de dados e Back-End, buscando transformar o que aprendo em projetos práticos.
 
@@ -88,7 +88,7 @@ Atualmente estou desenvolvendo meus conhecimentos em programação, desenvolvime
 
 ##
 
-## 💻 Meus projetos
+## Meus projetos
 
 | Projeto | Tecnologias | Descrição |
 |---|---|---|
